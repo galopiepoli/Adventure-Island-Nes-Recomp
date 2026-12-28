@@ -1,0 +1,1 @@
+Consulta README.md para compilar y jugar. El proyecto requiere una copia propia de Adventure Island Classic (Europe).nes durante la compilación y la ejecución.

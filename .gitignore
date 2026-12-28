@@ -1,0 +1,8 @@
+/generated/
+/build/
+/ref/
+/win/
+*.nes
+*.NES
+*.zip
+/capturas/
